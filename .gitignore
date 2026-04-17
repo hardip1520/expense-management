@@ -1,0 +1,21 @@
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Maven backend build output
+expense-management/target/
+
+# Frontend dependencies
+expense-management-frontend/node_modules/
+expense-management-frontend/dist/
+expense-management-frontend/.angular/
+expense-management-frontend/.env
+
+# Application properties (if contains real DB credentials)
+expense-management/src/main/resources/application.properties
+
+# OS files
+.DS_Store
+Thumbs.db
